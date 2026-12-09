@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ücretsiz Rakip İçerik Raporu | Matchfluence</title>
+<meta name="description" content="Rakiplerinin Instagram Reels içeriklerinde neyin işe yaradığını ücretsiz analiz edelim.">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<style>
+  :root {
+    --ink: #1c1a24;
+    --muted: #6b6878;
+    --line: #e4e1ea;
+    --bg: #faf9fc;
+    --card: #ffffff;
+    --accent: #6d3df5;
+    --accent-dark: #5228d6;
+    --ok: #1f8a4c;
+    --err: #c0392b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  main { max-width: 560px; margin: 0 auto; padding: 48px 20px 64px; }
+  .brand { font-weight: 700; letter-spacing: .02em; color: var(--accent); font-size: 15px; margin-bottom: 24px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+  .lead { color: var(--muted); margin: 0 0 28px; font-size: 17px; }
+  ul.perks { margin: 0 0 32px; padding: 0; list-style: none; }
+  ul.perks li { padding-left: 26px; position: relative; margin-bottom: 8px; }
+  ul.perks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  form { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+  label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+  .hint { color: var(--muted); font-size: 13px; font-weight: 400; }
+  input[type=email], input[type=text] {
+    width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 9px;
+    font-size: 16px; background: #fff; color: var(--ink);
+  }
+  input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+  .field { margin-bottom: 18px; }
+  .competitors input { margin-bottom: 8px; }
+  .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; margin-bottom: 12px; }
+  .check input { margin-top: 3px; width: 18px; height: 18px; flex: none; }
+  .check a { color: var(--accent); }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .cf-turnstile { margin: 18px 0; min-height: 65px; }
+  button {
+    width: 100%; padding: 13px; border: 0; border-radius: 10px; background: var(--accent);
+    color: #fff; font-size: 16px; font-weight: 600; cursor: pointer;
+  }
+  button:hover { background: var(--accent-dark); }
+  button:disabled { opacity: .6; cursor: default; }
+  .msg { margin-top: 16px; padding: 12px 14px; border-radius: 9px; font-size: 15px; display: none; }
+  .msg.ok { display: block; background: #e8f6ee; color: var(--ok); }
+  .msg.err { display: block; background: #fbeceb; color: var(--err); }
+  .small { color: var(--muted); font-size: 13px; margin-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">MATCHFLUENCE</div>
+  <h1>Rakiplerinin hangi içerikleri işe yarıyor?</h1>
+  <p class="lead">Rakiplerinin son Instagram Reels videolarını ücretsiz analiz edelim, sana kısa ve uygulanabilir bir rapor gönderelim.</p>
+  <ul class="perks">
+    <li>En iyi performans gösteren videolar ve neden işe yaradıkları</li>
+    <li>Kullandıkları formatlar, kancalar ve işbirlikleri</li>
+    <li>Rakiplerin kaçırdığı fırsatlar ve markana özel video fikirleri</li>
+  </ul>
+
+  <form id="form" novalidate>
+    <div class="field">
+      <label for="email">E-posta adresin</label>
+      <input type="email" id="email" name="email" autocomplete="email" required placeholder="ornek@markan.com">
+    </div>
+
+    <div class="field competitors">
+      <label>Rakiplerinin Instagram hesapları <span class="hint">(en az 1, en fazla 5)</span></label>
+      <input type="text" name="c" placeholder="@rakip1 veya instagram.com/rakip1" required>
+      <input type="text" name="c" placeholder="@rakip2 (isteğe bağlı)">
+      <input type="text" name="c" placeholder="@rakip3 (isteğe bağlı)">
+      <input type="text" name="c" placeholder="@rakip4 (isteğe bağlı)">
+      <input type="text" name="c" placeholder="@rakip5 (isteğe bağlı)">
+    </div>
+
+    <!-- Bot tuzağı: gerçek ziyaretçiler bu alanı görmez -->
+    <div class="hp" aria-hidden="true">
+      <label for="website">Web siteniz</label>
+      <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+
+    <label class="check">
+      <input type="checkbox" id="kvkk" required>
+      <span><a href="kvkk.html" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a>'ni okudum. E-posta adresimin rapor hazırlamak ve göndermek için işlenmesini kabul ediyorum.</span>
+    </label>
+    <label class="check">
+      <input type="checkbox" id="marketing">
+      <span>Matchfluence'tan influencer pazarlamasıyla ilgili e-posta almak istiyorum. <span class="hint">(isteğe bağlı)</span></span>
+    </label>
+
+    <div class="cf-turnstile" data-sitekey="0x4AAAAAAGl802awTdC0lUBA" data-language="tr"></div>
+
+    <button type="submit" id="submit">Ücretsiz raporumu iste</button>
+    <div class="msg" id="msg" role="status"></div>
+  </form>
+
+  <p class="small">Formu gönderince sana bir onay e-postası gelecek. Bağlantıya tıkladıktan sonra raporun 48 saat içinde hazırlanır.</p>
+</main>
+
+<script>
+  // Senaryo A webhook adresi
+  const WEBHOOK_URL = "https://hook.eu1.make.com/cpnq82b51gr40kt9ofy8ktfn5tmwifya";
+  // KVKK metni değişirse bu tarihi güncelle
+  const CONSENT_VERSION = "2026-12-07";
+
+  const form = document.getElementById("form");
+  const msg = document.getElementById("msg");
+  const btn = document.getElementById("submit");
+
+  function show(type, text) {
+    msg.className = "msg " + type;
+    msg.textContent = text;
+  }
+
+  // "@hesap", "instagram.com/hesap/" veya tam URL'yi sade kullanıcı adına çevirir
+  function cleanHandle(value) {
+    let v = (value || "").trim().toLowerCase();
+    if (!v) return "";
+    v = v.replace(/^https?:\/\//, "").replace(/^www\./, "");
+    v = v.replace(/^instagram\.com\//, "");
+    v = v.split(/[/?#]/)[0];
+    v = v.replace(/^@/, "");
+    return /^[a-z0-9._]{1,30}$/.test(v) ? v : null;
+  }
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    msg.className = "msg";
+
+    const email = form.email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return show("err", "Lütfen geçerli bir e-posta adresi yaz.");
+    }
+
+    const handles = [];
+    for (const input of form.querySelectorAll('input[name="c"]')) {
+      const h = cleanHandle(input.value);
+      if (h === null) return show("err", "\"" + input.value + "\" geçerli bir Instagram hesabı gibi görünmüyor.");
+      if (h && !handles.includes(h)) handles.push(h);
+    }
+    if (handles.length === 0) return show("err", "En az bir rakip hesabı yaz.");
+
+    if (!document.getElementById("kvkk").checked) {
+      return show("err", "Devam etmek için KVKK Aydınlatma Metni'ni onaylaman gerekiyor.");
+    }
+
+    const token = window.turnstile ? turnstile.getResponse() : "";
+    if (!token) return show("err", "Lütfen robot olmadığını doğrula.");
+
+    const body = new URLSearchParams({
+      email: email,
+      competitors: handles.slice(0, 5).join(","),
+      marketingConsent: document.getElementById("marketing").checked ? "evet" : "hayir",
+      consentVersion: CONSENT_VERSION,
+      website: form.website.value,
+      requestedAt: new Date().toISOString(),
+      cfToken: token
+    });
+
+    btn.disabled = true;
+    btn.textContent = "Gönderiliyor…";
+    try {
+      // Make bu adres için CORS başlığı döndürmediği için cevabı okumuyoruz
+      await fetch(WEBHOOK_URL, { method: "POST", mode: "no-cors", body: body });
+      form.reset();
+      show("ok", "Teşekkürler! " + email + " adresine bir onay e-postası gönderdik. Raporun hazırlanması için e-postadaki bağlantıya tıkla. Gelmezse spam klasörüne bak.");
+    } catch (err) {
+      show("err", "Bir bağlantı sorunu oldu. Lütfen birkaç dakika sonra tekrar dene.");
+    } finally {
+      if (window.turnstile) turnstile.reset();
+      btn.disabled = false;
+      btn.textContent = "Ücretsiz raporumu iste";
+    }
+  });
+</script>
+</body>
+</html>
